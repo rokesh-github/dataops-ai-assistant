@@ -127,7 +127,7 @@ export default function ChatPage() {
               <strong>Live demo</strong> · runs entirely in your browser with the 6 sample documents preloaded. The same
               agent loop (understand → retrieve → answer → evaluate → retry) uses TF-IDF search and extractive answers
               instead of an LLM. Upload your own .md/.txt/.sql files to try it on them.{" "}
-              <a href="https://github.com/sureshnarayananankumar/dataops-ai-assistant" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/rokesh-github/dataops-ai-assistant" target="_blank" rel="noopener noreferrer">
                 View source
               </a>
             </span>
